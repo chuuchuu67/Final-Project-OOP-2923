@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AniTracker - Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="details-page-wrap">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__brand">
+        <span class="logo">AniTracker</span>
+      </div>
+      <nav class="navbar__links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="details.html" class="nav-link">Details</a>
+        <a href="watchlist.html" class="nav-link">Watchlist</a>
+        <a href="recs.html" class="nav-link">Recommendations</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h2 class="section-title">Anime Details</h2>
+      
+      <!-- ANIME DETAILS WILL APPEAR HERE -->
+      <div id="animeDetail"></div>
+
+      <!-- ADD TO WATCHLIST FORM (only shows when anime is loaded) -->
+      <div id="addToWatchlistForm" class="watchlist-form" style="display: none;">
+        <h3>Add to Watchlist</h3>
+        
+        <div class="form-group">
+          <label>Episodes Watched:</label>
+          <input type="number" id="watchedEpisodes" min="0" value="0" class="form-input">
+        </div>
+        
+        <div class="form-group">
+          <label>Your Notes/Review:</label>
+          <textarea id="animeNotes" placeholder="Add your thoughts, review, or notes about this anime..." class="form-textarea"></textarea>
+        </div>
+        
+        <button id="addToWatchlistBtn" class="btn">Add to My Watchlist</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="details.js"></script>
+</body>
+</html>

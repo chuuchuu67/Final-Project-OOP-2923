@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AniTracker – Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="title">Details</h1>
+
+  <div id="animeDetail" style="max-width:900px;margin:0 auto 16px;"></div>
+
+  <div style="max-width:900px;margin:0 auto 20px;background:rgba(16,26,51,.85);border:1px solid #1c2a44;border-radius:14px;padding:14px;">
+    <label><b>Episodes Watched</b></label><br>
+    <input type="number" id="dateInput" min="0" placeholder="0" style="width:120px;"><br><br>
+
+    <label><b>Your Review</b></label><br>
+    <textarea id="planInput" rows="4" placeholder="Write your review..." style="width:100%;"></textarea><br><br>
+
+    <button id="saveBtn" class="btn">Add to My List</button>
+  </div>
+
+  <hr style="opacity:.2;max-width:900px;">
+
+  <h2 style="max-width:900px;margin:10px auto;">My Watchlist</h2>
+  <div id="listContainer" style="max-width:900px;margin:0 auto 40px;"></div>
+
+  <script src="itinerary.js"></script>
+</body>
+</html>

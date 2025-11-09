@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AniTracker - Recommendations</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="recommendations-page-wrap">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__brand">
+        <span class="logo">AniTracker</span>
+      </div>
+      <nav class="navbar__links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="details.html" class="nav-link">Details</a>
+        <a href="watchlist.html" class="nav-link">Watchlist</a>
+        <a href="recs.html" class="nav-link">Recommendations</a>
+      </nav>
+    </header>
+
+    <h1 class="page-title">Anime Recommendations</h1>
+    <p class="page-subtitle">High-rated anime recommendations for you to check out.</p>
+
+    <!-- Carousel Section -->
+    <div class="carousel-container">
+      <div class="carousel">
+        <div class="carousel-item">
+          <img src="https://cdn.myanimelist.net/images/anime/10/76343.jpg" alt="Demon Slayer" />
+          <h3>Demon Slayer: Mugen Train</h3>
+          <button class="btn">Add to Watchlist</button>
+        </div>
+        <div class="carousel-item">
+          <img src="https://cdn.myanimelist.net/images/anime/1745/106767.jpg" alt="Jujutsu Kaisen" />
+          <h3>Jujutsu Kaisen</h3>
+          <button class="btn">Add to Watchlist</button>
+        </div>
+        <div class="carousel-item">
+          <img src="https://cdn.myanimelist.net/images/anime/1574/114947.jpg" alt="Attack on Titan" />
+          <h3>Attack on Titan</h3>
+          <button class="btn">Add to Watchlist</button>
+        </div>
+      </div>
+
+      <!-- Carousel navigation buttons -->
+      <div class="carousel-nav">
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="recs.js"></script>
+</body>
+</html>

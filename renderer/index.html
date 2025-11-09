@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AniTracker - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/889/889221.png" />
+</head>
+<body>
+  <div class="home-page-wrap">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__brand">
+        <span class="logo">AniTracker</span>
+      </div>
+      <nav class="navbar__links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="details.html" class="nav-link">Details</a>
+        <a href="watchlist.html" class="nav-link">Watchlist</a>
+       <a href="recs.html" class="nav-link">Recommendations</a>
+</nav>
+    </header>
+
+    <!-- WELCOME HERO SECTION -->
+    <header class="hero">
+      <div class="hero__vignette"></div>
+      <div class="hero__content">
+        <h1 class="brand">Welcome to AniTracker</h1>
+        <p class="tagline">Your ultimate anime companion for discovering, tracking, and enjoying your favorite shows</p>
+
+        <!-- QUICK ACTIONS -->
+        <div class="quick-actions">
+          <a href="search.html" class="action-btn">
+            <span>🔍</span>
+            <h3>Search Anime</h3>
+            <p>Find any anime by title</p>
+          </a>
+          
+          <a href="recs.html" class="action-btn">
+            <span>⭐</span>
+            <h3>Top Recommendations</h3>
+            <p>Discover popular anime</p>
+          </a>
+          
+          <a href="watchlist.html" class="action-btn">
+            <span>📚</span>
+            <h3>My Watchlist</h3>
+            <p>Manage your anime collection</p>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURES SECTION -->
+    <main class="container">
+      <h2 class="section-title">Why Choose AniTracker?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>🎯 Accurate Info</h3>
+          <p>Get detailed information from the MyAnimeList API</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>💾 Track Progress</h3>
+          <p>Keep track of episodes watched and personal reviews</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>🚀 Easy to Use</h3>
+          <p>Clean interface designed for anime fans</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>📱 Always Available</h3>
+          <p>Desktop app that works offline with your data</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

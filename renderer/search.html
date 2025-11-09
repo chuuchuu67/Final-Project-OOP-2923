@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AniTracker - Search Anime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="search-page-wrap">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__brand">
+        <span class="logo">AniTracker</span>
+      </div>
+      <nav class="navbar__links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="details.html" class="nav-link">Details</a>
+        <a href="watchlist.html" class="nav-link">Watchlist</a>
+        <a href="recs.html" class="nav-link">Recommendations</a>
+      </nav>
+    </header>
+
+    <!-- SEARCH HERO SECTION -->
+    <header class="hero">
+      <div class="hero__vignette"></div>
+      <div class="hero__content">
+        <h1 class="brand">Search for Anime</h1>
+        <p class="tagline">Find your favorite anime shows and movies</p>
+
+        <!-- SEARCH BAR -->
+        <div class="searchbar">
+          <input type="text" id="animeInput" placeholder="Try: Naruto, One Piece, Attack on Titan..." />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- SEARCH RESULTS SECTION -->
+    <main class="container">
+      <h2 class="section-title">Search Results</h2>
+      <div id="result" class="grid"></div>
+    </main>
+  </div>
+
+  <script src="search.js"></script>
+</body>
+</html>
